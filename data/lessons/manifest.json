@@ -1,5 +1,5 @@
 {
-  "defaultLesson": "lesson-08",
+  "defaultLesson": "lesson-10",
   "lessons": [
     {
       "id": "lesson-01",
@@ -36,6 +36,12 @@
       "number": 8,
       "title": "Interpreting Prophetic Writings",
       "file": "lesson-08.json"
-    }
+    },
+    {
+      "id": "lesson-10",
+      "number": 10,
+      "title": "Prophetic Authority and Relevance",
+      "file": "lesson-10.json"
+    }    
   ]
 }
