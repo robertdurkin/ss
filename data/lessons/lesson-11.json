@@ -1,0 +1,418 @@
+{
+  "id": "lesson-11",
+  "number": 11,
+  "title": "God Takes the Initiative",
+  "titleAccent": "Initiative",
+  "intro": "December 5–11, 2026. In crucial moments, God takes the initiative through His prophets to reveal who He is and to turn His people’s hearts back to Him.",
+  "heroQuote": "God has taken and continues to take the initiative in man's salvation.",
+  "focus": {
+    "value": "12",
+    "label": "Study Sections"
+  },
+  "footer": {
+    "text": "Surely the Lord God does nothing, unless He reveals His secret to His servants the prophets",
+    "reference": "Amos 3:7",
+    "translation": "NKJV"
+  },
+  "themes": [
+    {
+      "id": "god-takes-the-initiative",
+      "title": "God Takes the Initiative in Crucial Moments",
+      "summary": "God reveals His purposes through prophets and acts to turn hearts back to Him. His patience and interventions can be misunderstood when people distrust His character.",
+      "passages": [
+        {
+          "id": "god-takes-the-initiative-amo-3-7",
+          "reference": "Amos 3:7",
+          "apiPassages": [
+            "AMO.3.7"
+          ]
+        },
+        {
+          "id": "god-takes-the-initiative-1ki-18-17-1ki-18-18",
+          "reference": "1 Kings 18:17–18",
+          "apiPassages": [
+            "1KI.18.17-1KI.18.18"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "Surely the Lord God does nothing, unless He reveals His secret to His servants the prophets",
+          "author": "The Bible",
+          "source": "Amos 3:7 (NKJV)"
+        }
+      ]
+    },
+    {
+      "id": "allegiance-before-the-sign",
+      "title": "Allegiance Before the Sign",
+      "summary": "Israel remains silent when asked whom to follow but welcomes a test by fire. A miracle alone cannot establish whether a power deserves worship.",
+      "passages": [
+        {
+          "id": "allegiance-before-the-sign-1ki-18-21",
+          "reference": "1 Kings 18:21",
+          "apiPassages": [
+            "1KI.18.21"
+          ]
+        },
+        {
+          "id": "allegiance-before-the-sign-1ki-18-24",
+          "reference": "1 Kings 18:24",
+          "apiPassages": [
+            "1KI.18.24"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "And Elijah came unto all the people, and said, How long halt ye between two opinions? if the Lord be God, follow him: but if Baal, then follow him. And the people answered him not a word.",
+          "author": "The Bible",
+          "source": "1 Kings 18:21"
+        },
+        {
+          "quote": "And call ye on the name of your gods, and I will call on the name of the Lord: and the God that answereth by fire, let him be God. And all the people answered and said, It is well spoken.",
+          "author": "The Bible",
+          "source": "1 Kings 18:24"
+        },
+        {
+          "quote": "The one who can do this is the one we had better worship.",
+          "author": "Teaching outline (author not supplied)",
+          "source": "Sabbath School Teaching Outline, December 5–11, 2026; hypothetical response"
+        }
+      ]
+    },
+    {
+      "id": "elijahs-prayer",
+      "title": "What Elijah Wanted Israel to Know",
+      "summary": "Elijah prays that Israel will recognize both the true God and His work of turning their hearts back. The sign reveals a God already seeking His people.",
+      "passages": [
+        {
+          "id": "elijahs-prayer-1ki-18-37",
+          "reference": "1 Kings 18:37",
+          "apiPassages": [
+            "1KI.18.37"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "Hear me, O Lord, hear me, that this people may know that thou art the Lord God, and that thou hast turned their heart back again.",
+          "author": "The Bible",
+          "source": "1 Kings 18:37"
+        }
+      ]
+    },
+    {
+      "id": "appeasement-or-response",
+      "title": "Appeasement or a Response to Grace",
+      "summary": "Baal’s prophets injure themselves to obtain an answer, while Elijah responds to God’s prior command and promise of rain. Salvation begins with God’s initiative, and human action responds to His grace.",
+      "passages": [
+        {
+          "id": "appeasement-or-response-1ki-18-26",
+          "reference": "1 Kings 18:26",
+          "apiPassages": [
+            "1KI.18.26"
+          ]
+        },
+        {
+          "id": "appeasement-or-response-1ki-18-28-1ki-18-29",
+          "reference": "1 Kings 18:28–29",
+          "apiPassages": [
+            "1KI.18.28-1KI.18.29"
+          ]
+        },
+        {
+          "id": "appeasement-or-response-1ki-18-1",
+          "reference": "1 Kings 18:1",
+          "apiPassages": [
+            "1KI.18.1"
+          ]
+        },
+        {
+          "id": "appeasement-or-response-1ki-18-37",
+          "reference": "1 Kings 18:37",
+          "apiPassages": [
+            "1KI.18.37"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "O Baal, hear us",
+          "author": "The Bible",
+          "source": "1 Kings 18:26; plea of the prophets of Baal"
+        },
+        {
+          "quote": "Hear me, O LORD, hear me",
+          "author": "The Bible",
+          "source": "1 Kings 18:37; Elijah’s prayer"
+        }
+      ]
+    },
+    {
+      "id": "altar-covenant-and-confession",
+      "title": "The Altar, the Covenant, and the Confession",
+      "summary": "The restored altar, twelve stones, and evening sacrifice recall God’s covenant and provision for atonement. Israel’s confession should express trust in the God who sought them, rather than fear-driven appeasement.",
+      "passages": [
+        {
+          "id": "altar-covenant-and-confession-1ki-18-30-1ki-18-32",
+          "reference": "1 Kings 18:30–32",
+          "apiPassages": [
+            "1KI.18.30-1KI.18.32"
+          ]
+        },
+        {
+          "id": "altar-covenant-and-confession-1ki-18-36-1ki-18-39",
+          "reference": "1 Kings 18:36–39",
+          "apiPassages": [
+            "1KI.18.36-1KI.18.39"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "And when all the people saw it, they fell on their faces: and they said, The Lord, he is the God; the Lord, he is the God.",
+          "author": "The Bible",
+          "source": "1 Kings 18:39"
+        },
+        {
+          "quote": "We have been trying to appease the wrong god. The Lord is clearly more powerful. We had better appease Him instead.",
+          "author": "Teaching outline (author not supplied)",
+          "source": "Sabbath School Teaching Outline, December 5–11, 2026; hypothetical response"
+        },
+        {
+          "quote": "The LORD, he is the God",
+          "author": "The Bible",
+          "source": "1 Kings 18:39; confession quoted in the teaching outline"
+        }
+      ]
+    },
+    {
+      "id": "counterfeit-fire",
+      "title": "Counterfeit Fire and Compelled Worship",
+      "summary": "Revelation describes a deceiving power that calls down fire, directs worship to the beast’s image, and threatens dissenters with death. Remembering Carmel’s sign without its purpose leaves worshipers vulnerable to deception.",
+      "passages": [
+        {
+          "id": "counterfeit-fire-rev-13-13-rev-13-15",
+          "reference": "Revelation 13:13–15",
+          "apiPassages": [
+            "REV.13.13-REV.13.15"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "13 And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,",
+          "author": "The Bible",
+          "source": "Revelation 13:13"
+        },
+        {
+          "quote": "14 And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.\n\n15 And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.",
+          "author": "The Bible",
+          "source": "Revelation 13:14–15"
+        }
+      ]
+    },
+    {
+      "id": "testing-prophetic-claims",
+      "title": "Testing Prophetic Claims",
+      "summary": "Even a fulfilled sign must be tested by its message and the allegiance it demands. Discernment remembers God’s redemption, obeys His commands, and refuses invitations to follow other gods.",
+      "passages": [
+        {
+          "id": "testing-prophetic-claims-deu-13-1-deu-13-5",
+          "reference": "Deuteronomy 13:1–5",
+          "apiPassages": [
+            "DEU.13.1-DEU.13.5"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "1 If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder,\n2 And the sign or the wonder come to pass, whereof he spake unto thee, saying, Let us go after other gods, which thou hast not known, and let us serve them;\n3 Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the Lord your God proveth you, to know whether ye love the Lord your God with all your heart and with all your soul.\n4 Ye shall walk after the Lord your God, and fear him, and keep his commandments, and obey his voice, and ye shall serve him, and cleave unto him.\n5 And that prophet, or that dreamer of dreams, shall be put to death; because he hath spoken to turn you away from the Lord your God, which brought you out of the land of Egypt, and redeemed you out of the house of bondage, to thrust thee out of the way which the Lord thy God commanded thee to walk in. So shalt thou put the evil away from the midst of thee.",
+          "author": "The Bible",
+          "source": "Deuteronomy 13:1–5"
+        }
+      ]
+    },
+    {
+      "id": "the-lamb-reveals-gods-character",
+      "title": "The Lamb Reveals God’s Character",
+      "summary": "The Lamb is worthy because He gave His blood to redeem people of every nation. His self-giving love contrasts with Baal’s demands and the beast’s threats against those who refuse worship.",
+      "passages": [
+        {
+          "id": "the-lamb-reveals-gods-character-rev-5-9",
+          "reference": "Revelation 5:9",
+          "apiPassages": [
+            "REV.5.9"
+          ]
+        },
+        {
+          "id": "the-lamb-reveals-gods-character-1ki-18-28",
+          "reference": "1 Kings 18:28",
+          "apiPassages": [
+            "1KI.18.28"
+          ]
+        },
+        {
+          "id": "the-lamb-reveals-gods-character-rev-13-15-rev-13-17",
+          "reference": "Revelation 13:15–17",
+          "apiPassages": [
+            "REV.13.15-REV.13.17"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "And they sang a new song, saying,\n\n“Worthy are you to take the scroll\n    and to open its seals,\nfor you were slain, and by your blood you ransomed people for God\n    from every tribe and language and people and nation,",
+          "author": "The Bible",
+          "source": "Revelation 5:9; wording as supplied in the teaching outline"
+        }
+      ]
+    },
+    {
+      "id": "gospel-foundation",
+      "title": "The Gospel Foundation: Christ Acts First",
+      "summary": "Christ died for sinners and draws all people through His cross. The outline presents salvation as a response to His prior action and final loss as resistance to His saving love.",
+      "passages": [
+        {
+          "id": "gospel-foundation-rom-5-8",
+          "reference": "Romans 5:8",
+          "apiPassages": [
+            "ROM.5.8"
+          ]
+        },
+        {
+          "id": "gospel-foundation-2co-5-14",
+          "reference": "2 Corinthians 5:14",
+          "apiPassages": [
+            "2CO.5.14"
+          ]
+        },
+        {
+          "id": "gospel-foundation-heb-2-9",
+          "reference": "Hebrews 2:9",
+          "apiPassages": [
+            "HEB.2.9"
+          ]
+        },
+        {
+          "id": "gospel-foundation-jhn-12-32",
+          "reference": "John 12:32",
+          "apiPassages": [
+            "JHN.12.32"
+          ]
+        },
+        {
+          "id": "gospel-foundation-2ti-1-10",
+          "reference": "2 Timothy 1:10",
+          "apiPassages": [
+            "2TI.1.10"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "But God shows his love for us in that while we were still sinners, Christ died for us.",
+          "author": "The Bible",
+          "source": "Romans 5:8"
+        },
+        {
+          "quote": "died for all",
+          "author": "The Bible",
+          "source": "2 Corinthians 5:14; excerpt as supplied in the teaching outline"
+        },
+        {
+          "quote": "death for every one",
+          "author": "The Bible",
+          "source": "Hebrews 2:9; excerpt as supplied in the teaching outline"
+        },
+        {
+          "quote": "all men",
+          "author": "The Bible",
+          "source": "John 12:32; excerpt alluded to in the teaching outline"
+        },
+        {
+          "quote": "has abolished death",
+          "author": "The Bible",
+          "source": "2 Timothy 1:10; excerpt as supplied in the teaching outline"
+        }
+      ]
+    },
+    {
+      "id": "elijahs-ministry-without-a-sign",
+      "title": "Elijah’s Ministry Without a Sign",
+      "summary": "Malachi’s promise of turning hearts is fulfilled in John the Baptist’s preparation of a people for the Lord. John performs no sign, yet carries out Elijah’s purpose through faithful testimony about Christ.",
+      "passages": [
+        {
+          "id": "elijahs-ministry-without-a-sign-mal-4-5-mal-4-6",
+          "reference": "Malachi 4:5–6",
+          "apiPassages": [
+            "MAL.4.5-MAL.4.6"
+          ]
+        },
+        {
+          "id": "elijahs-ministry-without-a-sign-luk-1-16-luk-1-17",
+          "reference": "Luke 1:16–17",
+          "apiPassages": [
+            "LUK.1.16-LUK.1.17"
+          ]
+        },
+        {
+          "id": "elijahs-ministry-without-a-sign-jhn-10-41",
+          "reference": "John 10:41",
+          "apiPassages": [
+            "JHN.10.41"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "quote": "Then many came to Him and said, “John performed no sign, but all the things that John spoke about this Man were true.”",
+          "author": "The Bible",
+          "source": "John 10:41"
+        }
+      ]
+    },
+    {
+      "id": "witness-that-turns-hearts",
+      "title": "A Witness That Turns Hearts Toward God",
+      "summary": "Warnings of judgment should reveal the true God and His initiative to restore people. The cross supplies a lasting basis for trust and exposes the difference between Christ’s love and coercive demands for worship.",
+      "passages": [
+        {
+          "id": "witness-that-turns-hearts-1ki-18-37",
+          "reference": "1 Kings 18:37",
+          "apiPassages": [
+            "1KI.18.37"
+          ]
+        },
+        {
+          "id": "witness-that-turns-hearts-rev-5-9",
+          "reference": "Revelation 5:9",
+          "apiPassages": [
+            "REV.5.9"
+          ]
+        },
+        {
+          "id": "witness-that-turns-hearts-rev-13-13-rev-13-15",
+          "reference": "Revelation 13:13–15",
+          "apiPassages": [
+            "REV.13.13-REV.13.15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "god-has-made-the-first-advance",
+      "title": "God Has Made the First Advance",
+      "summary": "God seeks people while they are still in rebellion. Ellen White’s picture of the shepherd finding and carrying the wounded sheep illustrates His initiating and restoring love.",
+      "passages": [],
+      "quotes": [
+        {
+          "quote": "God has made the first advance. While you were in rebellion against Him, He went forth to seek you. With the tender heart of the shepherd He left the ninety and nine, and went out into the wilderness to find that which was lost. The soul, bruised and wounded and ready to perish, He encircles in His arms of love, and joyfully bears it to the fold of safety.",
+          "author": "Ellen G. White",
+          "source": "Christ's Object Lessons, p. 186"
+        }
+      ]
+    }
+  ]
+}

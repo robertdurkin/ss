@@ -1,5 +1,5 @@
 {
-  "defaultLesson": "lesson-10",
+  "defaultLesson": "lesson-11",
   "lessons": [
     {
       "id": "lesson-01",
@@ -42,6 +42,12 @@
       "number": 10,
       "title": "Prophetic Authority and Relevance",
       "file": "lesson-10.json"
-    }    
+    },
+    {
+      "id": "lesson-11",
+      "number": 11,
+      "title": "Prophetic Manifestation in Crucial Moments",
+      "file": "lesson-11.json"
+    }
   ]
 }
